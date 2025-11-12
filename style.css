@@ -68,3 +68,9 @@ li{
   background-repeat: no-repeat;
   background-size: contain;
 }
+
+@media (min-width: 1024px) and (max-width: 1440px){
+  body{
+    background-size: 100% 100%;
+  }
+}
